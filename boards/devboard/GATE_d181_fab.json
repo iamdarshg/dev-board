@@ -1,0 +1,33 @@
+{
+  "board": "devboard",
+  "stem": "d181_fab",
+  "board_file": "d181_fab.kicad_pcb",
+  "board_bytes": 7371549,
+  "opens": 0,
+  "violations": 20,
+  "net_violations": 20,
+  "violation_types": {
+    "track_dangling": 19,
+    "copper_sliver": 1
+  },
+  "shorts": 0,
+  "crossings": 0,
+  "copper_finish": "ENIG",
+  "thickness_mm": 1.6,
+  "vias": 1903,
+  "via_nonthrough": 0,
+  "via_spans": [
+    "F.Cu->B.Cu"
+  ],
+  "via_histogram": {
+    "0.2500/0.150": 206,
+    "0.2502/0.150": 246,
+    "0.2540/0.150": 660,
+    "0.3000/0.150": 633,
+    "0.4000/0.200": 2,
+    "0.5000/0.250": 82,
+    "0.6000/0.300": 74
+  },
+  "min_via_drill": 0.15,
+  "drc_json": "drc_d181_fab.json"
+}

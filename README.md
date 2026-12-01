@@ -1,45 +1,47 @@
 # Dev Board
 
-RP2350 + STM32H7 sensor/reference board. 105 x 105 mm, 4 layers, ENIG.
+RP2350 + STM32H7 sensor and reference board. 105 x 105 mm, 4 copper layers, ENIG, every via through-hole.
 
-## Focus board
+## Boards of record
 
-| board | file | status |
-|---|---|---|
-| devboard | `boards/devboard/d181_fab.kicad_pcb` | focus |
+| board | file | opens | violations | shorts | crossings | vias | finish |
+|---|---|---|---|---|---|---|---|
+| `devboard` | `boards/devboard/d181_fab.kicad_pcb` | 0 | 20 | 0 | 0 | 1903 | ENIG |
 
-Only the board(s) in the table above are current. Every other `*.kicad_pcb` in this
-repository has been moved to [deprecated/](deprecated/) with a note naming what replaced
-it; those files are retained for provenance and must not be fabricated.
+These are the only boards in this repository that are current. Everything else is under `deprecated/` with a note naming what replaced it, kept for provenance and not to be fabricated.
 
-## What "current" means here
+## The defect that blocks ordering
 
-Each focus directory contains the whole fabrication set, not just the layout:
+Each layout carries footprints whose pads have **no `(net ...)` clause at all** - not a net of zero, an absent clause. A pad outside every net is invisible to connectivity checking, so a board can report `opens: 0` while a part is wired to nothing. Measured on these boards:
 
-- `<board>.kicad_pcb` and `<board>.kicad_pro` - the design of record and the design rules
-- `drc_<board>.json` - full `kicad-cli pcb drc` output for that exact pair
-- `GATE*.json` - the gate summary: unconnected count, violations by type, shorts,
-  crossings, layer count, finish, drill census
-- `fab/` - Gerbers, Excellon drill file, `.gbrjob` job file
-- `pos_kicad.csv`, `PCBWay_BOM.csv`, `PCBWay_CPL.csv` - assembly position and parts data
-- `PCBA_NOTES.md`, `README.md` - what is fabricated and what is still open
+| board | footprints | pads | un-netted pads | entirely un-netted footprints |
+|---|---|---|---|---|
+| `devboard` | 320 | 1507 | 105 | 7 |
 
-## Known defect that blocks ordering
+The affected references are named in `PLACEHOLDERS.md` in each board directory. Resolving them needs the schematic this layout came from, so it is a human decision per pad; nothing is guessed here. Mounting holes, fiducials and test points are excluded because they are legitimately net-free.
 
-Every board here carries pads that belong to **no net at all** - the pad has no `(net ...)`
-clause in the file rather than a net of zero. A pad outside every net is invisible to
-connectivity checking, so a board can report zero unconnected items while carrying parts
-wired to nothing. The affected references are listed in `PLACEHOLDERS.md` in each focus
-directory. Resolving them needs the schematic owner and is the main reason these boards are
-not yet orderable.
+## What each board directory holds
 
-## Reproducing a DRC run
+- `<stem>.kicad_pcb` and `<stem>.kicad_pro` - the design of record and its rules. `kicad-cli` pairs board and project **by stem**, so both must keep the same basename.
+- `drc_<stem>.json` - the full `kicad-cli pcb drc --severity-all` output for that pair
+- `GATE_<stem>.json` - opens, violations by type, shorts, crossings, via census, finish
+- `PLACEHOLDERS.md` / `PLACEHOLDER_SUMMARY.json` - the un-netted-pad finding
+- `fab/` - Gerbers, Excellon drill file, `.gbrjob`, and the KiCad position file
+- `PCBWay_BOM.csv`, `PCBWay_CPL.csv`, `PCBA_NOTES.md` - assembly data
+
+## Repository layout
+```
+boards/devboard/        the one current board and its whole fabrication set
+deprecated/             four earlier layouts, kept for provenance
+README.md
+```
+
+## Reproducing the gate
 
 ```
 "C:\Program Files\KiCad\9.0\bin\kicad-cli.exe" pcb drc \
-  --format json --severity-all --output drc.json boards/<name>/<board>.kicad_pcb
+  --format json --severity-all --units mm \
+  --output <board-dir>/drc_<stem>.json <board-dir>/<stem>.kicad_pcb
 ```
 
-`kicad-cli` pairs a board with its project file **by stem**, so the `.kicad_pcb` and
-`.kicad_pro` must share a basename and sit in the same directory - which is how they are
-stored here.
+`kicad-cli` reports an `--output` path but resolves the project from the board's basename, so a renamed copy silently falls back to the board's own stored rules.
