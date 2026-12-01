@@ -1,0 +1,119 @@
+Designator,Qty,Comment,Footprint,Manufacturer Part Number,Manufacturer,Note
+C102 C106 C107 C109 C110 C112 C113 C114 C115 C116 C119 C120 C121 C122 C123 C124 C125 C126 C129 C130 C134 C3 C5 C51 C55 C56 C57 C58 C59 C62 C63 C65 C69 C70 C75 C98 C99 C_ADC1 C_DVDD1 C_DVDD2 C_DVDD3 C_IOVDD1 C_IOVDD2 C_IOVDD3 C_IOVDD4 C_IOVDD5 C_IOVDD6 C_IOVDD7 C_IOVDD8 C_QSPI1 C_USB1 C_USB2 C_USBOTP1,53,100nF,,,,MPN MISSING - needs a human
+C36 C38 C44 C46 C47 C50 C52 C53 C60 C64 C67 C71 C74 C76 C77 C83 C_IOBULK1,17,10uF,,,,MPN MISSING - needs a human
+C103 C118 C131 C132 C19 C26 C27 C37 C40 C49 C54 C61 C68 C78 C84 C89,16,1uF,,,,MPN MISSING - needs a human
+R1 R10 R35 R43 R46 R47 R48 R49 R62 REN1,10,100k,,,,MPN MISSING - needs a human
+C11 C12 C14 C16 C17 C20 C34 C35 C45,9,0.1uF,,,,MPN MISSING - needs a human
+FB1 FB2 FB3 FB4 FB5 FB6 FB7 FB8 FB9,9,600R@100MHz,,,,MPN MISSING - needs a human
+C72 C79 C81 C85 C86 C87 C88 C92 C93,9,100n,,,,MPN MISSING - needs a human
+R11 R12 R51 R52 R53 R54 R55 R57 RPG1,9,10k,,,,MPN MISSING - needs a human
+R63 R64 RCC1 RCC2 RCC3 RCC4,6,5.1k,,,,MPN MISSING - needs a human
+C133 C31 C33 C41 C42 C43,6,2.2uF,,,,MPN MISSING - needs a human
+R30 R31 R32 R33 R34,5,47k,,,,MPN MISSING - needs a human
+R28 R29 R7 R8,4,27R,,,,MPN MISSING - needs a human
+R36 R37 R39 R40,4,1k 0.1%,,,,MPN MISSING - needs a human
+C13 C15 C18 C66,4,22uF,,,,MPN MISSING - needs a human
+R23 R24 R25 R27,4,2.2k,,,,MPN MISSING - needs a human
+C105 C111 C97,3,2.2uF low-ESR,,,,MPN MISSING - needs a human
+R6 R70 R71,3,1k,,,,MPN MISSING - needs a human
+C21 C22 C23,3,100pF,,,,MPN MISSING - needs a human
+R44 R50 RANT1,3,0R,,,,MPN MISSING - needs a human
+C100 C104 C48,3,4.7uF,,,,MPN MISSING - needs a human
+C10 C8 C9,3,4.7uF 6.3V X5R,,,,MPN MISSING - needs a human
+R20 R21 R22,3,75R,,,,MPN MISSING - needs a human
+C108 C117,2,6.8pF,,,,MPN MISSING - needs a human
+U11 U12,2,FT230XS-R,,,,MPN MISSING - needs a human
+R68 R69,2,10k STRAP LOW,,,,MPN MISSING - needs a human
+U10 U9,2,USBLC6-2P6,,,,MPN MISSING - needs a human
+R41 R42,2,33R,,,,MPN MISSING - needs a human
+C127 C128,2,18pF,,,,MPN MISSING - needs a human
+C6 C7,2,15pF C0G,,,,MPN MISSING - needs a human
+C135 C4,2,4.7nF,,,,MPN MISSING - needs a human
+J14 J15,2,Conn_01x03,,,,MPN MISSING - needs a human
+C24 C25,2,4.7pF,,,,MPN MISSING - needs a human
+C101 C96,2,12pF,,,,MPN MISSING - needs a human
+R66 R67,2,330R,,,,MPN MISSING - needs a human
+R3 R4,2,2R,,,,MPN MISSING - needs a human
+R58 R59,2,22R,,,,MPN MISSING - needs a human
+J18 J5,2,Conn_01x03_Pin,,,,MPN MISSING - needs a human
+J17 J4,2,USB-C Receptacle USB2,,,,MPN MISSING - needs a human
+Y3 Y4,2,40MHz,,,,MPN MISSING - needs a human
+C29 C30,2,22pF,,,,MPN MISSING - needs a human
+C28 C39,2,0.22uF,,,,MPN MISSING - needs a human
+J11 J16,2,ARM_JTAG_10,,,,MPN MISSING - needs a human
+R45 R65,2,1M,,,,MPN MISSING - needs a human
+R15 R16,2,0,,,,MPN MISSING - needs a human
+U14 U15,2,MX25R1635FZUIH0,,,,MPN MISSING - needs a human
+R18 R19,2,2M,,,,MPN MISSING - needs a human
+R13 R14,2,27,,,,MPN MISSING - needs a human
+R56,1,1.5k,,,,MPN MISSING - needs a human
+R17,1,47.5k,,,,MPN MISSING - needs a human
+J7,1,SMA_ANT_50OHM,,,,MPN MISSING - needs a human
+J19,1,Cortex SWD/JTAG,,,,MPN MISSING - needs a human
+C82,1,100nF DVDD,,,,MPN MISSING - needs a human
+C90,1,100nF VDD,,,,MPN MISSING - needs a human
+J12,1,SOP0_SELECT,,,,MPN MISSING - needs a human
+U2,1,LPS22HH,,,,MPN MISSING - needs a human
+J10,1,USB-C USB2 DEBUG,,,,MPN MISSING - needs a human
+RTOP1,1,3.00k,,,,MPN MISSING - needs a human
+U19,1,AP2112K-1.8,,,,MPN MISSING - needs a human
+L1,1,1uH LMLP07C7M1R0DTAS; Idc 15A / Isat 20A,,,,MPN MISSING - needs a human
+TR1,1,0900PC15A0036,,,,MPN MISSING - needs a human
+J1,1,VIN_IN,,,,MPN MISSING - needs a human
+Y6,1,32.768kHz,,,,MPN MISSING - needs a human
+U8,1,TLV75518PDBVR,,,,MPN MISSING - needs a human
+U24,1,LAN8742A-CZ-TR,,,,MPN MISSING - needs a human
+U21,1,AD9609BCPZRL7-80,,,,MPN MISSING - needs a human
+COUT1,1,47uF / >=6.3V,,,,MPN MISSING - needs a human
+J22,1,Conn_02x10_Counter_Clockwise,,,,MPN MISSING - needs a human
+U3,1,MIC28516T-E/PHA,,,,MPN MISSING - needs a human
+L2,1,3.3uH Abracon AOTA-B201610S3R3-101-T,,,,MPN MISSING - needs a human
+Y5,1,24MHz,,,,MPN MISSING - needs a human
+CSS1,1,12nF,,,,MPN MISSING - needs a human
+J3,1,TP_SW_FB,,,,MPN MISSING - needs a human
+J6,1,ARM_Cortex_Debug_10,,,,MPN MISSING - needs a human
+U6,1,XMSSJJ3G0PA-054,,,,MPN MISSING - needs a human
+Y1,1,12MHz ABM8-272-T3,,,,MPN MISSING - needs a human
+R60,1,100R,,,,MPN MISSING - needs a human
+C32,1,0.047uF,,,,MPN MISSING - needs a human
+CIN1,1,10uF / >=10V,,,,MPN MISSING - needs a human
+CSVIN1,1,1uF / >=10V,,,,MPN MISSING - needs a human
+C94,1,1nF VDD HF,,,,MPN MISSING - needs a human
+J23,1,Conn_02x04_Odd_Even,,,,MPN MISSING - needs a human
+U18,1,MM8108-MF15457,,,,MPN MISSING - needs a human
+U17,1,THS8136,,,,MPN MISSING - needs a human
+U20,1,PGA113AIDGSR,,,,MPN MISSING - needs a human
+U23,1,STM32H7S3Z8T6,,,,MPN MISSING - needs a human
+J13,1,SOP1_SELECT,,,,MPN MISSING - needs a human
+RCL1,1,2.21k,,,,MPN MISSING - needs a human
+R61,1,12.1k 1%,,,,MPN MISSING - needs a human
+J2,1,TP_EN_PG,,,,MPN MISSING - needs a human
+C80,1,100nF AVDD,,,,MPN MISSING - needs a human
+IC2,1,ENS161-BLGT_LGA9_T&R_1k5,,ENS161-BLGT LGA9 T&R 1k5,ScioSense,
+U16,1,AMS1117-1.8,,,,MPN MISSING - needs a human
+U13,1,IWRL6432BDBAAMFR,,,,MPN MISSING - needs a human
+RBOT1,1,665R,,,,MPN MISSING - needs a human
+COUT2,1,100uF / >=6.3V,,,,MPN MISSING - needs a human
+U4,1,RP2350B,,,,MPN MISSING - needs a human
+Y7,1,25MHz,,,,MPN MISSING - needs a human
+U1,1,MMC5633NJL,,,,MPN MISSING - needs a human
+R5,1,24.3k,,,,MPN MISSING - needs a human
+IC1,1,ICM-42670-P,,ICM-42670-P,TDK,
+C1,1,4.7uF / >=10V,,,,MPN MISSING - needs a human
+U5,1,XCC1352R1F3RGZR,,,,MPN MISSING - needs a human
+C2,1,2.2uF / >=10V,,,,MPN MISSING - needs a human
+U22,1,MCP6D11T-E/MS,,,,MPN MISSING - needs a human
+Y2,1,48MHz,,,,MPN MISSING - needs a human
+U7,1,TLV75518PDBV,,,,MPN MISSING - needs a human
+J20,1,USB-C USB2 DEVICE,,,,MPN MISSING - needs a human
+J8,1,3V3_IN,,,,MPN MISSING - needs a human
+R2,1,60.4k,,,,MPN MISSING - needs a human
+R9,1,33R 1%,,,,MPN MISSING - needs a human
+C73,1,100nF BIAS,,,,MPN MISSING - needs a human
+CIN2,1,39uF / >=10V,,,,MPN MISSING - needs a human
+R38,1,10k 1%,,,,MPN MISSING - needs a human
+C95,1,22pF C0G,,,,MPN MISSING - needs a human
+U25,1,USBLC6-2SC6,,,,MPN MISSING - needs a human
+J21,1,HR911105A MAGJACK,,,,MPN MISSING - needs a human
+R26,1,3.8k,,,,MPN MISSING - needs a human
+C91,1,100nF VOCM,,,,MPN MISSING - needs a human

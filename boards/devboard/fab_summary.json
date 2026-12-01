@@ -1,0 +1,43 @@
+{
+  "stem": "d106_fab",
+  "opens": 6,
+  "violations": 147,
+  "types": {
+    "clearance": 23,
+    "hole_clearance": 9,
+    "track_dangling": 31,
+    "via_dangling": 13,
+    "hole_to_hole": 19,
+    "holes_co_located": 2,
+    "lib_footprint_issues": 52,
+    "copper_sliver": 1
+  },
+  "shorts": 0,
+  "tracks_crossing": 14,
+  "vias": 1930,
+  "jb_nets": [
+    "/AD9609/SCOPE_PGA_CS_N_JB",
+    "/IWRL6432BD/GPIO_5_JB",
+    "/RP2350/GPIO39_JB",
+    "/RP2350/GPIO40_ADC0_JB",
+    "/RP2350/GPIO47_ADC7_JB",
+    "/RP2350/SWDIO_JB",
+    "/STM32H7/PC7_JB",
+    "/STM32H7/PM1_JB"
+  ],
+  "jb_count": 10,
+  "sub_floor": 23,
+  "min_spacing": 0.0064,
+  "jumper_nets": [
+    "/AD9609/SCOPE_PGA_CS_N_JB",
+    "/IWRL6432BD/GPIO_5_JB",
+    "/RP2350/GPIO39_JB",
+    "/RP2350/GPIO40_ADC0_JB",
+    "/RP2350/GPIO47_ADC7_JB",
+    "/RP2350/SWDIO_JB",
+    "/STM32H7/PC7_JB",
+    "/STM32H7/PM1_JB",
+    "/THX8136/BLANK_JB",
+    "/XCC1352R1F3RGZR/DIO_29_JB"
+  ]
+}

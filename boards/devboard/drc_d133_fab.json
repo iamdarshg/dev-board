@@ -1,0 +1,664 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-29T04:55:38+0530",
+    "kicad_version": "9.0.7",
+    "schematic_parity": [],
+    "source": "d133_fab.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/STM32H7/HSE_IN] on Top Layer, length 0.0006 mm",
+                    "pos": {
+                        "x": 15.593111,
+                        "y": 63.464692
+                    },
+                    "uuid": "54eb3f34-39d6-4b6a-b72f-51ed21909339"
+                },
+                {
+                    "description": "Track [/STM32H7/HSE_IN] on Top Layer, length 1.5925 mm",
+                    "pos": {
+                        "x": 15.033263,
+                        "y": 65.617067
+                    },
+                    "uuid": "8f4b313c-45a0-4c04-bb60-640fa2be4f97"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/Power/EN] on Ground Layer 1, length 0.7500 mm",
+                    "pos": {
+                        "x": 64.7,
+                        "y": 57.15
+                    },
+                    "uuid": "fc2653a2-31b9-45fc-a1dc-55f52dda3e88"
+                },
+                {
+                    "description": "Pad 2 [/Power/EN] of REN1 on Top Layer",
+                    "pos": {
+                        "x": 63.925,
+                        "y": 55.6
+                    },
+                    "uuid": "1b1f39f4-e48e-4efe-826e-86a69cb2c969"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/AD9609/SCOPE_DRIVER_PD_N] on Top Layer, length 0.9872 mm",
+                    "pos": {
+                        "x": 49.018092,
+                        "y": 82.702606
+                    },
+                    "uuid": "2d348e48-3583-4289-baf8-a03bbdc56d4d"
+                },
+                {
+                    "description": "Track [/AD9609/SCOPE_DRIVER_PD_N] on Top Layer, length 1.8385 mm",
+                    "pos": {
+                        "x": 53.7,
+                        "y": 78.3
+                    },
+                    "uuid": "173dc3fb-d8e6-4df4-a31c-0f933d623f1f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/XCC1352R1F3RGZR/DIO_12] on Power Layer 2, length 1.0000 mm",
+                    "pos": {
+                        "x": 57.7197,
+                        "y": 68.3507
+                    },
+                    "uuid": "bf19f71c-501e-414e-9afa-1dd1f842ba91"
+                },
+                {
+                    "description": "Track [/XCC1352R1F3RGZR/DIO_12] on Power Layer 2, length 0.4400 mm",
+                    "pos": {
+                        "x": 56.1997,
+                        "y": 68.8707
+                    },
+                    "uuid": "be660f48-560f-43f6-881f-b55c9fc2f1f1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/RP2350/GPIO46_ADC6] on Ground Layer 1, length 14.0267 mm",
+                    "pos": {
+                        "x": 65.8144,
+                        "y": 83.4
+                    },
+                    "uuid": "d32188e0-2a11-4bc8-99e7-f4f53f483fbb"
+                },
+                {
+                    "description": "Track [/RP2350/GPIO46_ADC6] on Power Layer 2, length 11.3966 mm",
+                    "pos": {
+                        "x": 94.6865,
+                        "y": 59.3856
+                    },
+                    "uuid": "542732b9-e0fb-4828-84e5-49abef8fe121"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation (netclass 'SIGNAL_6MIL' clearance 0.0800 mm; actual 0.0612 mm)",
+            "items": [
+                {
+                    "description": "Track [/IWRL6432BD/GPIO_2] on Ground Layer 1, length 0.5315 mm",
+                    "pos": {
+                        "x": 59.7,
+                        "y": 82.2
+                    },
+                    "uuid": "24043fbd-05c8-437e-b089-65647ce3f0b4"
+                },
+                {
+                    "description": "Track [/AD9609/SCOPE_PGA_CS_N] on Ground Layer 1, length 1.0817 mm",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 82.11
+                    },
+                    "uuid": "8a87d1f1-44ab-4306-a22b-56ad828ac427"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'SIGNAL_6MIL' clearance 0.0800 mm; actual 0.0305 mm)",
+            "items": [
+                {
+                    "description": "Pad 32 [/Power/PG] of U3 on Top Layer",
+                    "pos": {
+                        "x": 60.725,
+                        "y": 62.26
+                    },
+                    "uuid": "1680618a-637f-4c17-adbe-830977ff84d2"
+                },
+                {
+                    "description": "Via [/RP2350/GPIO31] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 61.0384,
+                        "y": 62.5
+                    },
+                    "uuid": "35b85dfa-4ec4-4d8b-8638-50cc7a69dd29"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'SIGNAL_6MIL' clearance 0.0800 mm; actual 0.0064 mm)",
+            "items": [
+                {
+                    "description": "Via [/RP2350/SWCLK] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 60.4429,
+                        "y": 63.0724
+                    },
+                    "uuid": "180007a9-3d2a-4172-9b8b-fdd0acba5f28"
+                },
+                {
+                    "description": "Pad 2 [GND] of U3 on Top Layer",
+                    "pos": {
+                        "x": 60.26,
+                        "y": 63.375
+                    },
+                    "uuid": "1d31465a-a593-4d54-b72e-38d1250e34bc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.1200 mm; actual 0.1007 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [/Power/ILIM] of U3 on Top Layer",
+                    "pos": {
+                        "x": 60.26,
+                        "y": 62.725
+                    },
+                    "uuid": "a4e7c519-89fa-4d4c-bcd8-d55f5169691e"
+                },
+                {
+                    "description": "Via [/RP2350/SWCLK] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 60.4429,
+                        "y": 63.0724
+                    },
+                    "uuid": "180007a9-3d2a-4172-9b8b-fdd0acba5f28"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.1200 mm; actual 0.0564 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U3 on Top Layer",
+                    "pos": {
+                        "x": 60.26,
+                        "y": 63.375
+                    },
+                    "uuid": "1d31465a-a593-4d54-b72e-38d1250e34bc"
+                },
+                {
+                    "description": "Via [/RP2350/SWCLK] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 60.4429,
+                        "y": 63.0724
+                    },
+                    "uuid": "180007a9-3d2a-4172-9b8b-fdd0acba5f28"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.1200 mm; actual 0.1026 mm)",
+            "items": [
+                {
+                    "description": "Pad 31 [/Power/SVIN] of U3 on Top Layer",
+                    "pos": {
+                        "x": 61.375,
+                        "y": 62.26
+                    },
+                    "uuid": "a214dde1-2f3c-473b-b9b3-6b21e29ef572"
+                },
+                {
+                    "description": "Via [/RP2350/GPIO31] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 61.0384,
+                        "y": 62.5
+                    },
+                    "uuid": "35b85dfa-4ec4-4d8b-8638-50cc7a69dd29"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.1200 mm; actual 0.0805 mm)",
+            "items": [
+                {
+                    "description": "Pad 32 [/Power/PG] of U3 on Top Layer",
+                    "pos": {
+                        "x": 60.725,
+                        "y": 62.26
+                    },
+                    "uuid": "1680618a-637f-4c17-adbe-830977ff84d2"
+                },
+                {
+                    "description": "Via [/RP2350/GPIO31] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 61.0384,
+                        "y": 62.5
+                    },
+                    "uuid": "35b85dfa-4ec4-4d8b-8638-50cc7a69dd29"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [GND] on Power Layer 2, length 0.8655 mm",
+                    "pos": {
+                        "x": 55.98,
+                        "y": 20.4
+                    },
+                    "uuid": "332461a5-d77c-4a6d-ae6a-b34a3459242e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/IWRL6432BD/1V8] on Bottom Layer, length 2.9095 mm",
+                    "pos": {
+                        "x": 57.1028,
+                        "y": 21.1092
+                    },
+                    "uuid": "d5b9423d-5bfe-465a-8cda-4718a6d163ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/STM32H7/HSE_IN] on Top Layer, length 1.5925 mm",
+                    "pos": {
+                        "x": 15.033263,
+                        "y": 65.617067
+                    },
+                    "uuid": "8f4b313c-45a0-4c04-bb60-640fa2be4f97"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/Power/EN] on Ground Layer 1, length 0.7500 mm",
+                    "pos": {
+                        "x": 64.7,
+                        "y": 57.15
+                    },
+                    "uuid": "fc2653a2-31b9-45fc-a1dc-55f52dda3e88"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/AD9609/SCOPE_PGA_CS_N] on Top Layer, length 2.5500 mm",
+                    "pos": {
+                        "x": 36.449999,
+                        "y": 76.649999
+                    },
+                    "uuid": "7d14cab1-5461-401b-a2e7-428fbf23371f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/AD9609/SCOPE_DRIVER_PD_N] on Top Layer, length 1.8385 mm",
+                    "pos": {
+                        "x": 53.7,
+                        "y": 78.3
+                    },
+                    "uuid": "173dc3fb-d8e6-4df4-a31c-0f933d623f1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/AD9609/SCOPE_DRIVER_PD_N] on Top Layer, length 0.9872 mm",
+                    "pos": {
+                        "x": 49.018092,
+                        "y": 82.702606
+                    },
+                    "uuid": "2d348e48-3583-4289-baf8-a03bbdc56d4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/XCC1352R1F3RGZR/DIO_12] on Power Layer 2, length 0.4400 mm",
+                    "pos": {
+                        "x": 56.1997,
+                        "y": 68.8707
+                    },
+                    "uuid": "be660f48-560f-43f6-881f-b55c9fc2f1f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/XCC1352R1F3RGZR/DIO_12] on Power Layer 2, length 1.0000 mm",
+                    "pos": {
+                        "x": 57.7197,
+                        "y": 68.3507
+                    },
+                    "uuid": "bf19f71c-501e-414e-9afa-1dd1f842ba91"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/STM32H7/PM3] on Power Layer 2, length 22.8550 mm",
+                    "pos": {
+                        "x": 61.5911,
+                        "y": 30.3952
+                    },
+                    "uuid": "f874e8f4-4eb9-45cb-98b5-662d3cd2ab68"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/STM32H7/PM1] on Top Layer, length 1.5000 mm",
+                    "pos": {
+                        "x": 49.1,
+                        "y": 32.8
+                    },
+                    "uuid": "d3021681-37da-454f-9d80-f07cfa821259"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/STM32H7/PC7] on Top Layer, length 6.9296 mm",
+                    "pos": {
+                        "x": 55.3,
+                        "y": 65.0
+                    },
+                    "uuid": "3d71ef70-711e-42bd-8a21-fcbb8d06edab"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/IWRL6432BD/GPIO_2] on Ground Layer 1, length 3.4131 mm",
+                    "pos": {
+                        "x": 63.75,
+                        "y": 34.609808
+                    },
+                    "uuid": "64c6054c-41d8-43e5-b913-eedd2f57b390"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/IWRL6432BD/GPIO_4] on Top Layer, length 1.1468 mm",
+                    "pos": {
+                        "x": 55.839414,
+                        "y": 19.842215
+                    },
+                    "uuid": "a6af033e-d5d4-4455-ab8a-4b05cdeb3684"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/IWRL6432BD/GPIO_4] on Top Layer, length 0.7682 mm",
+                    "pos": {
+                        "x": 55.542788,
+                        "y": 19.733956
+                    },
+                    "uuid": "f2ce239a-8428-4c22-a8cb-92ef504b130e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/RP2350/GPIO46_ADC6] on Ground Layer 1, length 14.0267 mm",
+                    "pos": {
+                        "x": 65.8144,
+                        "y": 83.4
+                    },
+                    "uuid": "d32188e0-2a11-4bc8-99e7-f4f53f483fbb"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/RP2350/GPIO46_ADC6] on Power Layer 2, length 11.3966 mm",
+                    "pos": {
+                        "x": 94.6865,
+                        "y": 59.3856
+                    },
+                    "uuid": "542732b9-e0fb-4828-84e5-49abef8fe121"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1495 mm; actual 0.1326 mm)",
+            "items": [
+                {
+                    "description": "Via [/IWRL6432BD/RADAR_1V2_INT] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 57.002575,
+                        "y": 23.926747
+                    },
+                    "uuid": "5fb2c091-aeee-481c-878f-8f1fe8e51885"
+                },
+                {
+                    "description": "Via [/IWRL6432BD/RADAR_1V2_INT] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 56.75,
+                        "y": 23.8
+                    },
+                    "uuid": "f72925a6-3a0d-4962-9d03-0631313e5740"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1495 mm; actual 0.0421 mm)",
+            "items": [
+                {
+                    "description": "Via [/IWRL6432BD/JTAG_TMS] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 89.0545,
+                        "y": 17.614
+                    },
+                    "uuid": "31c88d79-a80d-4755-9f96-5a6f6ea6ae8d"
+                },
+                {
+                    "description": "PTH pad 2 [/IWRL6432BD/JTAG_TMS] of J11",
+                    "pos": {
+                        "x": 89.27,
+                        "y": 18.0
+                    },
+                    "uuid": "76a9a7c4-50c3-4bca-883d-1a49457ec457"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1495 mm; actual 0.0476 mm)",
+            "items": [
+                {
+                    "description": "Via [/IWRL6432BD/JTAG_TCK] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 89.713506,
+                        "y": 19.330356
+                    },
+                    "uuid": "851c993c-14cd-44a9-a12c-b6c71b36865a"
+                },
+                {
+                    "description": "PTH pad 4 [/IWRL6432BD/JTAG_TCK] of J11",
+                    "pos": {
+                        "x": 89.27,
+                        "y": 19.27
+                    },
+                    "uuid": "c2bcf315-2215-4866-8b62-245c54de3f3b"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1495 mm; actual 0.0421 mm)",
+            "items": [
+                {
+                    "description": "Via [/IWRL6432BD/JTAG_TMS] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 89.0545,
+                        "y": 17.614
+                    },
+                    "uuid": "31c88d79-a80d-4755-9f96-5a6f6ea6ae8d"
+                },
+                {
+                    "description": "PTH pad 2 [/IWRL6432BD/JTAG_TMS] of J11",
+                    "pos": {
+                        "x": 89.27,
+                        "y": 18.0
+                    },
+                    "uuid": "76a9a7c4-50c3-4bca-883d-1a49457ec457"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.1495 mm; actual 0.0476 mm)",
+            "items": [
+                {
+                    "description": "Via [/IWRL6432BD/JTAG_TCK] on Top Layer - Bottom Layer",
+                    "pos": {
+                        "x": 89.713506,
+                        "y": 19.330356
+                    },
+                    "uuid": "851c993c-14cd-44a9-a12c-b6c71b36865a"
+                },
+                {
+                    "description": "PTH pad 4 [/IWRL6432BD/JTAG_TCK] of J11",
+                    "pos": {
+                        "x": 89.27,
+                        "y": 19.27
+                    },
+                    "uuid": "c2bcf315-2215-4866-8b62-245c54de3f3b"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Copper sliver (Ground Layer 1)",
+            "items": [],
+            "severity": "warning",
+            "type": "copper_sliver"
+        }
+    ]
+}

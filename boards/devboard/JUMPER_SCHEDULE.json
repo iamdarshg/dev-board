@@ -1,0 +1,251 @@
+{
+ "jumpers": [
+  {
+   "idx": 1,
+   "net": "/THX8136/BLANK",
+   "layer": "F.Cu",
+   "cut_len_mm": 12.307,
+   "pad_a": "U17.23",
+   "at_a": [
+    2.261,
+    4.216
+   ],
+   "layers_a": [
+    "F.Cu"
+   ],
+   "pad_b": "U23.75",
+   "at_b": [
+    10.662,
+    7.75
+   ],
+   "layers_b": [
+    "F.Cu"
+   ],
+   "separation_mm": 9.11,
+   "solderable": true,
+   "signal_class": "logic",
+   "note": "both landing pads on an outer layer",
+   "net_of_pad_a": "/THX8136/BLANK",
+   "net_of_pad_b": "/THX8136/BLANK"
+  },
+  {
+   "idx": 2,
+   "net": "/XCC1352R1F3RGZR/DIO_29",
+   "layer": "In1.Cu",
+   "cut_len_mm": 20.466,
+   "pad_a": "J22.20",
+   "at_a": [
+    2.54,
+    22.86
+   ],
+   "layers_a": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+   ],
+   "pad_b": "U5.42",
+   "at_b": [
+    0.25,
+    -3.438
+   ],
+   "layers_b": [
+    "F.Cu"
+   ],
+   "separation_mm": 26.4,
+   "solderable": true,
+   "signal_class": "logic",
+   "note": "both landing pads on an outer layer",
+   "net_of_pad_a": "/XCC1352R1F3RGZR/DIO_29",
+   "net_of_pad_b": "/XCC1352R1F3RGZR/DIO_29"
+  },
+  {
+   "idx": 3,
+   "net": "/Power/EN",
+   "layer": "In1.Cu",
+   "cut_len_mm": 1.562,
+   "pad_a": "U3.24",
+   "at_a": [
+    2.74,
+    -2.275
+   ],
+   "layers_a": [
+    "F.Cu"
+   ],
+   "pad_b": "REN1.2",
+   "at_b": [
+    0.825,
+    0.0
+   ],
+   "layers_b": [
+    "F.Cu"
+   ],
+   "separation_mm": 2.97,
+   "solderable": true,
+   "signal_class": "logic",
+   "note": "both landing pads on an outer layer",
+   "net_of_pad_a": "/Power/EN",
+   "net_of_pad_b": "/Power/EN"
+  },
+  {
+   "idx": 4,
+   "net": "/RP2350/GPIO13",
+   "layer": "In1.Cu",
+   "cut_len_mm": 6.428,
+   "pad_a": "U23.90",
+   "at_a": [
+    10.662,
+    0.25
+   ],
+   "layers_a": [
+    "F.Cu"
+   ],
+   "pad_b": "U4.12",
+   "at_b": [
+    -5.25,
+    0.6
+   ],
+   "layers_b": [
+    "F.Cu"
+   ],
+   "separation_mm": 15.92,
+   "solderable": true,
+   "signal_class": "logic",
+   "note": "both landing pads on an outer layer",
+   "net_of_pad_a": "/RP2350/GPIO13",
+   "net_of_pad_b": "/RP2350/GPIO13"
+  },
+  {
+   "idx": 5,
+   "net": "/XCC1352R1F3RGZR/DIO_24",
+   "layer": "In1.Cu",
+   "cut_len_mm": 18.924,
+   "pad_a": "J22.15",
+   "at_a": [
+    0.0,
+    17.78
+   ],
+   "layers_a": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+   ],
+   "pad_b": "U5.37",
+   "at_b": [
+    2.75,
+    -3.438
+   ],
+   "layers_b": [
+    "F.Cu"
+   ],
+   "separation_mm": 21.39,
+   "solderable": true,
+   "signal_class": "logic",
+   "note": "both landing pads on an outer layer",
+   "net_of_pad_a": "/XCC1352R1F3RGZR/DIO_24",
+   "net_of_pad_b": "/XCC1352R1F3RGZR/DIO_24"
+  },
+  {
+   "idx": 6,
+   "net": "/XCC1352R1F3RGZR/DIO_13",
+   "layer": "In2.Cu",
+   "cut_len_mm": 18.188,
+   "pad_a": "J22.4",
+   "at_a": [
+    2.54,
+    2.54
+   ],
+   "layers_a": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+   ],
+   "pad_b": "U5.19",
+   "at_b": [
+    0.25,
+    3.438
+   ],
+   "layers_b": [
+    "F.Cu"
+   ],
+   "separation_mm": 2.46,
+   "solderable": true,
+   "signal_class": "logic",
+   "note": "both landing pads on an outer layer",
+   "net_of_pad_a": "/XCC1352R1F3RGZR/DIO_13",
+   "net_of_pad_b": "/XCC1352R1F3RGZR/DIO_13"
+  },
+  {
+   "idx": 7,
+   "net": "/XCC1352R1F3RGZR/DIO_12",
+   "layer": "In2.Cu",
+   "cut_len_mm": 0.735,
+   "pad_a": "J22.5",
+   "at_a": [
+    0.0,
+    5.08
+   ],
+   "layers_a": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+   ],
+   "pad_b": "U5.18",
+   "at_b": [
+    -0.25,
+    3.438
+   ],
+   "layers_b": [
+    "F.Cu"
+   ],
+   "separation_mm": 1.66,
+   "solderable": true,
+   "signal_class": "logic",
+   "note": "both landing pads on an outer layer",
+   "net_of_pad_a": "/XCC1352R1F3RGZR/DIO_12",
+   "net_of_pad_b": "/XCC1352R1F3RGZR/DIO_12"
+  },
+  {
+   "idx": 13,
+   "net": "/STM32H7/PM1_JB",
+   "pad_a": "U23.112",
+   "pad_b": "U17.35",
+   "separation_mm": 8.93,
+   "solderable": true,
+   "net_of_pad_a": "/STM32H7/PM1_JB",
+   "net_of_pad_b": "/STM32H7/PM1"
+  },
+  {
+   "idx": 14,
+   "net": "/STM32H7/PC7_JB",
+   "pad_a": "U23.85",
+   "pad_b": "U17.6",
+   "separation_mm": 15.18,
+   "solderable": true,
+   "net_of_pad_a": "/STM32H7/PC7_JB",
+   "net_of_pad_b": "/STM32H7/PC7"
+  },
+  {
+   "idx": 15,
+   "net": "/AD9609/SCOPE_PGA_CS_N_JB",
+   "pad_a": "U23.47",
+   "pad_b": "R35.1",
+   "separation_mm": 11.06,
+   "solderable": true,
+   "net_of_pad_a": "/AD9609/SCOPE_PGA_CS_N_JB",
+   "net_of_pad_b": "/AD9609/SCOPE_PGA_CS_N"
+  }
+ ],
+ "solderable": 10,
+ "total": 10,
+ "rule": "pad-to-pad hand wire on the cut net; both pads must be on F.Cu or B.Cu",
+ "owner_constraints": {
+  "max_jumpers": "5-10 (m07962)",
+  "count": 10,
+  "rationale": "every wire is a low-current logic signal: XCC1352 DIO/JTAG, RP2350 GPIO13, STM32H7 PM1/PC7, THX8136 BLANK, AD9609 scope CS, /Power/EN (enable, not a power rail). No power rail, no ground, no crystal, no RF, no differential pair, no analog front end is cut.",
+  "excluded": "the 7 crossings that remain are power/sensitive class or leave only one pad-bearing island"
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "count": 15,
+ "cap": 10,
+ "over": 5,
+ "wires": [
+  {
+   "jmp": "JMP1",
+   "net": "/RP2350/GPIO39",
+   "a": "U2.6",
+   "b": "U4.48",
+   "mm": 37.7,
+   "cls": "logic",
+   "w": "net severed: 0 tracks between the two pads"
+  },
+  {
+   "jmp": "JMP2",
+   "net": "/RP2350/GPIO40_ADC0",
+   "a": "U2.5",
+   "b": "U4.49",
+   "mm": 36.9,
+   "cls": "logic",
+   "w": "net severed: 0 tracks between the two pads"
+  },
+  {
+   "jmp": "JMP3",
+   "net": "/RP2350/SWDIO",
+   "a": "U4.34",
+   "b": "J5.1",
+   "mm": 53.6,
+   "cls": "debug",
+   "w": "net severed: 0 tracks between the two pads"
+  },
+  {
+   "jmp": "JMP4",
+   "net": "/RP2350/GPIO47_ADC7",
+   "a": "J23.2",
+   "b": "U4.58",
+   "mm": 40.1,
+   "cls": "logic",
+   "w": "net severed: 0 tracks between the two pads"
+  },
+  {
+   "jmp": "JMP5",
+   "net": "/IWRL6432BD/GPIO_5",
+   "a": "U13.J10",
+   "b": "U4.21",
+   "mm": 68.5,
+   "cls": "logic",
+   "w": "net severed: 0 tracks between the two pads"
+  },
+  {
+   "jmp": "JMP6",
+   "net": "/THX8136/BLANK",
+   "a": "U17.23",
+   "b": "U23.75",
+   "mm": 9.11,
+   "cls": "logic",
+   "w": "crossing closure: removes a hard short between two nets"
+  },
+  {
+   "jmp": "JMP7",
+   "net": "/XCC1352R1F3RGZR/DIO_29",
+   "a": "J22.20",
+   "b": "U5.42",
+   "mm": 26.4,
+   "cls": "logic",
+   "w": "crossing closure: removes a hard short between two nets"
+  },
+  {
+   "jmp": "JMP8",
+   "net": "/Power/EN",
+   "a": "U3.24",
+   "b": "REN1.2",
+   "mm": 2.97,
+   "cls": "logic",
+   "w": "crossing closure: removes a hard short between two nets"
+  },
+  {
+   "jmp": "JMP9",
+   "net": "/RP2350/GPIO13",
+   "a": "U23.90",
+   "b": "U4.12",
+   "mm": 15.92,
+   "cls": "logic",
+   "w": "crossing closure: removes a hard short between two nets"
+  },
+  {
+   "jmp": "JMP10",
+   "net": "/XCC1352R1F3RGZR/DIO_24",
+   "a": "J22.15",
+   "b": "U5.37",
+   "mm": 21.39,
+   "cls": "logic",
+   "w": "crossing closure: removes a hard short between two nets"
+  },
+  {
+   "jmp": "JMP11",
+   "net": "/XCC1352R1F3RGZR/DIO_13",
+   "a": "J22.4",
+   "b": "U5.19",
+   "mm": 2.46,
+   "cls": "logic",
+   "w": "crossing closure: removes a hard short between two nets"
+  },
+  {
+   "jmp": "JMP12",
+   "net": "/XCC1352R1F3RGZR/DIO_12",
+   "a": "J22.5",
+   "b": "U5.18",
+   "mm": 1.66,
+   "cls": "logic",
+   "w": "crossing closure: removes a hard short between two nets"
+  },
+  {
+   "jmp": "JMP13",
+   "net": "/STM32H7/PM1",
+   "a": "U23.112",
+   "b": "U17.35",
+   "mm": 8.93,
+   "cls": "logic",
+   "w": "documented split: net had no copper between the two pads"
+  },
+  {
+   "jmp": "JMP14",
+   "net": "/STM32H7/PC7",
+   "a": "U23.85",
+   "b": "U17.6",
+   "mm": 15.18,
+   "cls": "logic",
+   "w": "documented split: net had no copper between the two pads"
+  },
+  {
+   "jmp": "JMP15",
+   "net": "/AD9609/SCOPE_PGA_CS_N",
+   "a": "U23.47",
+   "b": "R35.1",
+   "mm": 11.06,
+   "cls": "logic",
+   "w": "documented split: net had no copper between the two pads"
+  }
+ ],
+ "note": "Fab-layer annotations only; no copper added; DRC identical with and without"
+}
