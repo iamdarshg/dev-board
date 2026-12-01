@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/da8ee54a-e881-4f89-9f46-b5967a1850ef?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # dev-real — what's left to do
 
 Self-contained project: board + schematics + libraries. Unzip anywhere and open
