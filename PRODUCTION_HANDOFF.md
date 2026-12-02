@@ -1,4 +1,9 @@
-# Production handoff
+# Historical production handoff
+
+> **Superseded. Do not fabricate from this page or its files.** This document
+> records an earlier `dev-real-production` PCB, not the current d181 layout.
+> Follow the [current engineering status](README.md#boards-of-record) instead.
+> The archived instructions below remain for provenance only.
 
 ## Release artifacts
 
