@@ -10,6 +10,28 @@ RP2350 + STM32H7 sensor and reference board. 105 x 105 mm, 4 copper layers, ENIG
 
 These are the only boards in this repository that are current. Everything else is under `deprecated/` with a note naming what replaced it, kept for provenance and not to be fabricated.
 
+## Revision status
+
+**Current revision: `boards/devboard/d181_fab.kicad_pcb`** (with its rules file
+`boards/devboard/d181_fab.kicad_pro`, which `kicad-cli` pairs by stem). It entered the
+history at commit `1bd4bf2` (2026-12-01). The four earlier layouts still present in this
+repository are **DEPRECATED — historical reference only; do not fabricate**. They were
+moved here unchanged, so their bytes and history are intact.
+
+| status | path in this repo | last upstream commit | blob at that commit | replaced by |
+|---|---|---|---|---|
+| **current** | `boards/devboard/d181_fab.kicad_pcb` | `1bd4bf2` (2026-12-01) | — | — |
+| DEPRECATED — do not fabricate | `deprecated/dev-real-production.kicad_pcb` | `392eedf` (2026-12-01) | `621c711` | `boards/devboard/d181_fab.kicad_pcb` |
+| DEPRECATED — do not fabricate | `deprecated/dev-real.kicad_pcb` | `392eedf` (2026-12-01) | `9ea6378` | `boards/devboard/d181_fab.kicad_pcb` |
+| DEPRECATED — do not fabricate | `deprecated/dev_board.kicad_pcb` | `392eedf` (2026-12-01) | `cc346c3` | `boards/devboard/d181_fab.kicad_pcb` |
+| DEPRECATED — do not fabricate | `deprecated/dev-real-production-fab/dev-real-production.kicad_pcb` | `392eedf` (2026-12-01) | `5513cc4` | `boards/devboard/d181_fab.kicad_pcb` |
+
+All fabrication and assembly instructions in this README point at the current revision and
+nothing else: Gerbers, drill file, job file, position file, BOM and CPL are the ones beside
+`d181_fab.kicad_pcb` in `boards/devboard/`. There are no obsolete variants in any default
+release path, and no tags exist in this repository, so the commit ids above are the
+reference points. Per-variant details are in `deprecated/DEPRECATED.md`.
+
 ## The defect that blocks ordering
 
 Each layout carries footprints whose pads have **no `(net ...)` clause at all** - not a net of zero, an absent clause. A pad outside every net is invisible to connectivity checking, so a board can report `opens: 0` while a part is wired to nothing. Measured on these boards:
