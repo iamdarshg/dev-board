@@ -42,6 +42,15 @@ jobs:
           test -f boards/devboard/d181_fab.kicad_pro
           sha256sum boards/devboard/d181_fab.kicad_pcb boards/devboard/d181_fab.kicad_pro
           rm -f drc-production.json
+          python3 - <<'PY'
+          import json, pathlib, sys
+          project = pathlib.Path("boards/devboard/d181_fab.kicad_pro")
+          settings = json.loads(project.read_text())["board"]["design_settings"]
+          if settings["rule_severities"].get("unconnected_items") != "error":
+              sys.exit("Current PCB project does not treat unconnected items as errors")
+          if settings.get("drc_exclusions") != []:
+              sys.exit("Current PCB project has unreviewed DRC exclusions")
+          PY
           kicad-cli pcb drc \
             --output drc-production.json \
             --format json \
