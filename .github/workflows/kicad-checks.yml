@@ -1,13 +1,9 @@
 name: KiCad checks
 
-# Protects `main`: every pull request into main (and pushes to main) must keep the
-# production board DRC-clean. Run the KiCad 9 CLI headlessly in the official image.
-#
-# The `drc-production` job is the REQUIRED gate (currently 0 violations / 0 unconnected).
-# The `drc-working` and `erc` jobs are informational (continue-on-error) because the
-# working board and schematic still carry documented TODOs (e.g. the 14 unconnected
-# items and the floating SCOPE_BIAS net noted in README.md); flip their
-# `continue-on-error` to false once those are resolved to make them blocking too.
+# The required check runs against the current engineering candidate. Its
+# historical job/check name is retained for branch protection. Error-only DRC
+# is a merge check, not a fabrication release gate. The root schematic's ERC
+# remains informational until it is reconciled to the current PCB.
 
 on:
   pull_request:
@@ -39,15 +35,19 @@ jobs:
       - name: KiCad version
         run: kicad-cli version
 
-      - name: Run DRC on production board
+      - name: Run error-only DRC on the current engineering candidate
         run: |
           set -eu
+          test -f boards/devboard/d181_fab.kicad_pcb
+          test -f boards/devboard/d181_fab.kicad_pro
+          sha256sum boards/devboard/d181_fab.kicad_pcb boards/devboard/d181_fab.kicad_pro
+          rm -f drc-production.json
           kicad-cli pcb drc \
             --output drc-production.json \
             --format json \
             --severity-error \
             --exit-code-violations \
-            dev-real-production.kicad_pcb
+            boards/devboard/d181_fab.kicad_pcb
 
       - name: Enforce 0 violations and 0 unconnected
         if: always()
@@ -58,16 +58,21 @@ jobs:
           if not p.exists():
               sys.exit("DRC report was not produced")
           d = json.loads(p.read_text())
-          viol = len(d.get("violations", []))
-          unconn = len(d.get("unconnected_items", []))
+          if pathlib.Path(d.get("source") or "").name != "d181_fab.kicad_pcb":
+              sys.exit("DRC report is not for the current d181 board")
+          for key in ("violations", "unconnected_items"):
+              if not isinstance(d.get(key), list):
+                  sys.exit(f"DRC report missing required array: {key}")
+          viol = len(d["violations"])
+          unconn = len(d["unconnected_items"])
           print(f"violations={viol} unconnected={unconn}")
           if viol or unconn:
               for v in d.get("violations", [])[:50]:
                   print("VIOL:", v.get("severity"), v.get("type"), v.get("description"))
               for u in d.get("unconnected_items", [])[:50]:
                   print("UNCONNECTED:", u.get("description"))
-              sys.exit("Production board is not clean — blocking merge into main.")
-          print("Production board is DRC-clean.")
+              sys.exit("Current engineering board failed error-only DRC.")
+          print("Error-only DRC passed; this is not fabrication approval.")
           PY
 
       - name: Upload DRC report
@@ -76,33 +81,6 @@ jobs:
         with:
           name: drc-production-report
           path: drc-production.json
-
-  drc-working:
-    name: DRC — dev-real working (informational)
-    runs-on: ubuntu-latest
-    container:
-      image: kicad/kicad:9.0
-      options: --user root
-    env:
-      HOME: /tmp
-    continue-on-error: true
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Run DRC on working board
-        run: |
-          kicad-cli pcb drc \
-            --output drc-working.json \
-            --format json \
-            --severity-error \
-            --exit-code-violations \
-            dev-real.kicad_pcb
-      - name: Upload DRC report
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: drc-working-report
-          path: drc-working.json
 
   erc:
     name: ERC — dev-real schematic (informational)
