@@ -1,0 +1,12 @@
+(version 1)
+# TI SNLA387 10/100 skew screen. Gap/uncoupled are diagnostic only.
+(rule "Ethernet MDI TX diagnostic screen"
+ (condition "A.NetName == '/STM32H7/PHY_TXP' || A.NetName == '/STM32H7/PHY_TXN'")
+ (constraint skew (max 1.27mm))
+ (constraint diff_pair_gap (min 0.10mm) (opt 0.15mm) (max 0.20mm))
+ (constraint diff_pair_uncoupled (max 5mm)))
+(rule "Ethernet MDI RX diagnostic screen"
+ (condition "A.NetName == '/STM32H7/PHY_RXP' || A.NetName == '/STM32H7/PHY_RXN'")
+ (constraint skew (max 1.27mm))
+ (constraint diff_pair_gap (min 0.10mm) (opt 0.15mm) (max 0.20mm))
+ (constraint diff_pair_uncoupled (max 5mm)))
