@@ -39,3 +39,12 @@ The recovered-subset diagnostic reported **889 findings (701 errors, 188 warning
 - Report SHA-256: `ff25abdee1975930d20ffb87b30ab3d211e63ccd7595841670d582b7655946b6`
 
 All outstanding findings stay held, release FAIL.
+
+## Additional generic repository-library restoration (02:31 IST)
+
+Eight additional pinned original generic files across five complete directories were recovered in a separate isolated copy. The board and original library table remained byte-identical. Native reported findings fell from 889 to **870** (701 errors, 169 warnings, zero opens). All 19 targeted unavailable-library rows disappeared (101 → 82); mismatch warnings remained at 2. No additional design change, geometry equivalence, warning waiver or manufacturing approval was established.
+
+- Per-blob manifest SHA-256: `bce8a871b6bd24048dc434999732f0847174028060160a21e9128a403186f894`
+- Report SHA-256: `db31a19e14a2711a672743fac8ffb2ee129b5a6cd78b20d95d3a7e03cdf8339c`
+
+The remaining generic library obstacles include unresolved placeholders and incompatible external library references. Preserve them as unresolved, not hidden. Release stays FAIL.
