@@ -28,3 +28,14 @@ Diagnostic report SHA-256: `9e126a0cf9c90acc4c9feed6f665e97712c4b396e59daf4138ab
 The 91-finding difference is a tooling/reporting change, **not 91 resolved design defects**. Seven additional mismatch findings surfaced. The earlier unavailable-library count was capped; changing availability changes what is visible. No identical-geometry equivalence or waiver was established, and the alternative configuration is not an exact restored library set. All outstanding mismatches and release gates remain held.
 
 Do not compare these mixed profiles as if they were one canonical release history. No order, assembly approval, or manufacturing signoff was issued.
+
+## Recovered repository-library subset (02:22 IST)
+
+The review-checkpoint creation commit `99d4b5f77f286561361f0890334bc3d1f0cb2c72` omitted the corresponding project-local library directories while retaining the table. Versioned generic library directories were found in the pinned original repository revision. Thirteen ordinary connector/passive files were recovered in an isolated tooling copy; one unresolved placeholder and all unrelated/custom libraries were excluded. Each recovered file was verified against its pinned Git blob; the PCB, project, schematic, rules and checkpoint table remained byte-identical.
+
+The recovered-subset diagnostic reported **889 findings (701 errors, 188 warnings, zero opens)**, versus 895 with the stock-library configuration and 986 with missing paths. Library-unavailable findings remained 101; mismatch findings were 2 versus 8 with stock. This is a partial tooling restoration, not a complete original checkpoint bundle or geometry-equivalence certification. No additional board design closures are claimed.
+
+- Recovery manifest SHA-256: `6300c02b8bc07aeb815bd2f139267543f6450224aa18deda9a185cbcc22fe971`
+- Report SHA-256: `ff25abdee1975930d20ffb87b30ab3d211e63ccd7595841670d582b7655946b6`
+
+All outstanding findings stay held, release FAIL.
