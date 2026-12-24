@@ -8,7 +8,7 @@ RP2350 + STM32H7 sensor and reference board. 105 x 105 mm, 4 copper layers, ENIG
 |---|---|---|---|---|---|---|---|
 | `devboard` | `boards/devboard/d181_fab.kicad_pcb` | 0 | 20 | 0 | 0 | 1903 | ENIG |
 
-These are the only boards in this repository that are current. Everything else is under `deprecated/` with a note naming what replaced it, kept for provenance and not to be fabricated.
+This is the canonical board of record, not an approved fabrication release. Separate review checkpoints are held under `boards/devboard/review-checkpoints/`; earlier layouts under `deprecated/` and archived release bundles are historical only. See the [current release gate ledger](docs/pcbway-release-gate-ledger.md). **Overall release status: FAIL — not for fabrication or order.** Table values above describe the recorded canonical results, not the held review checkpoint.
 
 ## Revision status
 
