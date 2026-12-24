@@ -1,5 +1,7 @@
 # dev-board Fabrication Release Notes
 
+> **Historical bundle — NOT FOR CURRENT FABRICATION OR ORDER.** These notes and archived exports describe September 2026 revisions, not the held December PR #11 review candidate. Their historical verification results must not be applied to the current PCB. Current release status is **FAIL**; the selected PCBWay process and same-revision release evidence are not confirmed. See the [current release gate ledger](../../docs/pcbway-release-gate-ledger.md), including exact review PCB hash and conditional audit results. The original historical notes below are preserved unchanged.
+
 Revision: main @ (see SHA256SUMS.csv for exact source hashes)
 Generated: 2026-09-08 (Asia/Calcutta)
 Generator: KiCad 9.0.7 CLI
