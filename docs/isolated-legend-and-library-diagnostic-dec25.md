@@ -48,3 +48,13 @@ Eight additional pinned original generic files across five complete directories 
 - Report SHA-256: `db31a19e14a2711a672743fac8ffb2ee129b5a6cd78b20d95d3a7e03cdf8339c`
 
 The remaining generic library obstacles include unresolved placeholders and incompatible external library references. Preserve them as unresolved, not hidden. Release stays FAIL.
+
+## Third exact generic-library subset (03:03 IST)
+
+Three additional pinned ordinary generic library blobs were restored in an isolated tooling copy, excluding a named custom part and an unresolved placeholder. The PCB, project, rules, library table, schematics and earlier recovered files remained byte-identical. Reported findings fell from 870 to **861** (701 errors, 160 warnings, zero opens; parity 1). Unavailable-library rows fell from 82 to 73; mismatch rows remained 2. These nine changes are library availability only, not design closure. The generic archive-recovery lane is held on missing or incompatible references; no substitution or warning suppression was made.
+
+- Manifest SHA-256: `d9b44b2fd4d6ce0119f393b88a6a3b9cda7ee7504743822b88db20a21307eb49`
+- Report SHA-256: `7c2b3744fd8bf8021c80f70e55db0cc8a2417fe2c9f1e9ac3f51ad2af60ac752`
+- Receipt SHA-256: `2ced43b2c7070490f616c001060286be5358e34f8c839f48505e24d8e86d83e4`
+
+Release remains FAIL; no fabrication approval.
