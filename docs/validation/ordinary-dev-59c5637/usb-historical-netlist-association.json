@@ -1,0 +1,334 @@
+{
+  "board_sha256": "71512771fb16bf34ed5fc37423ebd1143a9a8aa864ea0a2e2d0d8d70408240ad",
+  "historical_netlist_sha256": "159d496dab02dcf9f7b25cc9f2554db7a3eff465f491ebbc7c375653c48259b7",
+  "historical_source": "D:\\dev-real-finish\\dev-real.kicad_sch",
+  "historical_date": "2026-07-18T17:38:00+0530",
+  "limited_usb_association": {
+    "/STM32H7/3V3_USB": {
+      "board_pads": [
+        {
+          "ref": "U23",
+          "pad": "115"
+        },
+        {
+          "ref": "U23",
+          "pad": "116"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "U23",
+          "pad": "115"
+        },
+        {
+          "ref": "U23",
+          "pad": "116"
+        }
+      ],
+      "same": true
+    },
+    "/STM32H7/USB_FS_DM": {
+      "board_pads": [
+        {
+          "ref": "U23",
+          "pad": "124"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "U23",
+          "pad": "124"
+        }
+      ],
+      "same": true
+    },
+    "/STM32H7/USB_FS_DP": {
+      "board_pads": [
+        {
+          "ref": "U23",
+          "pad": "125"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "U23",
+          "pad": "125"
+        }
+      ],
+      "same": true
+    },
+    "/STM32H7/USB_VBUS_SENSE": {
+      "board_pads": [
+        {
+          "ref": "U23",
+          "pad": "126"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "U23",
+          "pad": "126"
+        }
+      ],
+      "same": true
+    },
+    "/RP2350/USB_DM_IC": {
+      "board_pads": [
+        {
+          "ref": "U4",
+          "pad": "66"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "U4",
+          "pad": "66"
+        }
+      ],
+      "same": true
+    },
+    "/RP2350/USB_DP_IC": {
+      "board_pads": [
+        {
+          "ref": "U4",
+          "pad": "67"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "U4",
+          "pad": "67"
+        }
+      ],
+      "same": true
+    },
+    "/RP2350/USB_VBUS": {
+      "board_pads": [
+        {
+          "ref": "J4",
+          "pad": "A4"
+        },
+        {
+          "ref": "J4",
+          "pad": "A9"
+        },
+        {
+          "ref": "J4",
+          "pad": "B4"
+        },
+        {
+          "ref": "J4",
+          "pad": "B9"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "J4",
+          "pad": "A4"
+        },
+        {
+          "ref": "J4",
+          "pad": "A9"
+        },
+        {
+          "ref": "J4",
+          "pad": "B4"
+        },
+        {
+          "ref": "J4",
+          "pad": "B9"
+        }
+      ],
+      "same": true
+    },
+    "/RP2350/USB_D_P_CONN": {
+      "board_pads": [
+        {
+          "ref": "J4",
+          "pad": "A6"
+        },
+        {
+          "ref": "J4",
+          "pad": "B6"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "J4",
+          "pad": "A6"
+        },
+        {
+          "ref": "J4",
+          "pad": "B6"
+        }
+      ],
+      "same": true
+    },
+    "/RP2350/USB_D_N_CONN": {
+      "board_pads": [
+        {
+          "ref": "J4",
+          "pad": "A7"
+        },
+        {
+          "ref": "J4",
+          "pad": "B7"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "J4",
+          "pad": "A7"
+        },
+        {
+          "ref": "J4",
+          "pad": "B7"
+        }
+      ],
+      "same": true
+    },
+    "/STM32H7/USB_VBUS": {
+      "board_pads": [
+        {
+          "ref": "J20",
+          "pad": "A4"
+        },
+        {
+          "ref": "J20",
+          "pad": "A9"
+        },
+        {
+          "ref": "J20",
+          "pad": "B4"
+        },
+        {
+          "ref": "J20",
+          "pad": "B9"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "J20",
+          "pad": "A4"
+        },
+        {
+          "ref": "J20",
+          "pad": "A9"
+        },
+        {
+          "ref": "J20",
+          "pad": "B4"
+        },
+        {
+          "ref": "J20",
+          "pad": "B9"
+        }
+      ],
+      "same": true
+    },
+    "/STM32H7/USB_CC1": {
+      "board_pads": [
+        {
+          "ref": "J20",
+          "pad": "A5"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "J20",
+          "pad": "A5"
+        }
+      ],
+      "same": true
+    },
+    "/STM32H7/USB_CONN_DP": {
+      "board_pads": [
+        {
+          "ref": "J20",
+          "pad": "A6"
+        },
+        {
+          "ref": "J20",
+          "pad": "B6"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "J20",
+          "pad": "A6"
+        },
+        {
+          "ref": "J20",
+          "pad": "B6"
+        }
+      ],
+      "same": true
+    },
+    "/STM32H7/USB_CONN_DM": {
+      "board_pads": [
+        {
+          "ref": "J20",
+          "pad": "A7"
+        },
+        {
+          "ref": "J20",
+          "pad": "B7"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "J20",
+          "pad": "A7"
+        },
+        {
+          "ref": "J20",
+          "pad": "B7"
+        }
+      ],
+      "same": true
+    },
+    "/STM32H7/USB_CC2": {
+      "board_pads": [
+        {
+          "ref": "J20",
+          "pad": "B5"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "J20",
+          "pad": "B5"
+        }
+      ],
+      "same": true
+    },
+    "/STM32H7/USB_SHIELD": {
+      "board_pads": [
+        {
+          "ref": "J20",
+          "pad": "S1"
+        },
+        {
+          "ref": "J20",
+          "pad": "S1"
+        },
+        {
+          "ref": "J20",
+          "pad": "S1"
+        },
+        {
+          "ref": "J20",
+          "pad": "S1"
+        }
+      ],
+      "historical_netlist_pads": [
+        {
+          "ref": "J20",
+          "pad": "S1"
+        }
+      ],
+      "same": true
+    }
+  },
+  "scope": "metadata-only USB port/ordinary MCU pin comparison, no electrical or simulation result"
+}

@@ -1,0 +1,127 @@
+{
+  "commit": "59c56371507061639988822c0019e66c07e54461",
+  "inputs": {
+    "d181_fab.kicad_pcb": "71512771FB16BF34ED5FC37423EBD1143A9A8AA864EA0A2E2D0D8D70408240AD",
+    "d181_fab.kicad_pro": "DF7B67DDC7E7F44AD1A76153DF22101BD01841ECFEB3633A6D27A276A4CCA1F4",
+    "PCBWay_BOM.csv": "9C06CA5237F46D3E6ADBA794C4D8D9B3BD437DC97CED9C60A654F4ADD970E94B",
+    "fab\\d181_fab-job.gbrjob": "DDC4D08593A1EBF59400FD74B999CC28F6295357248B3E4CD5F0BA57FD2F6489"
+  },
+  "nativePackageAndBomIdentity": [
+    {
+      "reference": "J10",
+      "packageIdentity": "MATCH",
+      "manufacturer": "GCT Semiconductor",
+      "mpn": "USB4105-GF-A",
+      "label": "USB-C USB2 DEBUG",
+      "status": "identity-only; no load or thermal model qualification"
+    },
+    {
+      "reference": "J17",
+      "packageIdentity": "MATCH",
+      "manufacturer": "GCT Semiconductor",
+      "mpn": "USB4105-GF-A",
+      "label": "USB-C Receptacle USB2",
+      "status": "identity-only; no load or thermal model qualification"
+    },
+    {
+      "reference": "U23",
+      "packageIdentity": "MATCH",
+      "manufacturer": "STMicroelectronics",
+      "mpn": "STM32H7S3Z8T6",
+      "label": "STM32H7S3Z8T6",
+      "status": "identity-only; no load or thermal model qualification"
+    },
+    {
+      "reference": "U4",
+      "packageIdentity": "MATCH",
+      "manufacturer": "Raspberry Pi",
+      "mpn": "RP2350B",
+      "label": "RP2350B",
+      "status": "identity-only; no load or thermal model qualification"
+    },
+    {
+      "reference": "J4",
+      "packageIdentity": "MATCH",
+      "manufacturer": "GCT Semiconductor",
+      "mpn": "USB4105-GF-A",
+      "label": "USB-C Receptacle USB2",
+      "status": "identity-only; no load or thermal model qualification"
+    },
+    {
+      "reference": "J20",
+      "packageIdentity": "MATCH",
+      "manufacturer": "GCT Semiconductor",
+      "mpn": "USB4105-GF-A",
+      "label": "USB-C USB2 DEVICE",
+      "status": "identity-only; no load or thermal model qualification"
+    }
+  ],
+  "gerberJob": {
+    "boardThicknessMm": 1.6,
+    "layerCount": 4,
+    "layerTypesAndThickness": [
+      {
+        "Type": "SolderMask",
+        "Thickness": 0.0305,
+        "Material": "SM-001"
+      },
+      {
+        "Type": "Copper",
+        "Thickness": 0.035
+      },
+      {
+        "Type": "Dielectric",
+        "Thickness": 0.175,
+        "Material": "NP-140F"
+      },
+      {
+        "Type": "Copper",
+        "Thickness": 0.0152
+      },
+      {
+        "Type": "Dielectric",
+        "Thickness": 1.1358,
+        "Material": "FR4-Generic"
+      },
+      {
+        "Type": "Copper",
+        "Thickness": 0.0152
+      },
+      {
+        "Type": "Dielectric",
+        "Thickness": 0.175,
+        "Material": "NP-140F"
+      },
+      {
+        "Type": "Copper",
+        "Thickness": 0.035
+      },
+      {
+        "Type": "SolderMask",
+        "Thickness": 0.0305,
+        "Material": "SM-001"
+      }
+    ]
+  },
+  "officialGenericComponentReferences": {
+    "USB4105": "https://gct.co/files/specs/usb4105-spec.pdf",
+    "STM32H7S3Z8T6": "https://www.st.com/en/microcontrollers-microprocessors/stm32h7s3z8.html",
+    "RP2350B": "https://www.raspberrypi.com/documentation/microcontrollers/microcontroller-chips.html"
+  },
+  "materialThermalInputsAvailable": false,
+  "dedicatedBenchLoadsAvailable": false,
+  "mechanicalEnvironmentBoundaryAvailable": false,
+  "verifiedComponentThermalModelsAvailable": false,
+  "simulationRun": false,
+  "gate": "FAIL: insufficient physically qualified input",
+  "excluded": [
+    "whole-board simulation",
+    "other subsystems",
+    "RF",
+    "radar",
+    "IMU",
+    "flight",
+    "unknown load coupling"
+  ],
+  "noCanonicalChanges": true
+}

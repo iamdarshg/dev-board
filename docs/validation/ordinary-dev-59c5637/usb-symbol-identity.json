@@ -1,0 +1,62 @@
+{
+  "canonical": [
+    {
+      "ref": "J10",
+      "value": "USB-C USB2 DEBUG",
+      "path": [
+        "/d950bef0-f4c5-4ebb-aabe-71281bdfb2ac/6bce7d44-c535-4e40-aa23-22365707bbbd"
+      ]
+    },
+    {
+      "ref": "J17",
+      "value": "USB-C Receptacle USB2",
+      "path": [
+        "/fb5495dc-7ba5-45fd-96e3-47ad6543d411/83685a06-21cd-4dff-964d-ad23bcf38c6a"
+      ]
+    },
+    {
+      "ref": "J4",
+      "value": "USB-C Receptacle USB2",
+      "path": [
+        "/aca29eb6-0c72-4046-8a0b-da3f388ccf14/62897a55-4368-4fe0-996b-e9df8c683d10"
+      ]
+    },
+    {
+      "ref": "J20",
+      "value": "USB-C USB2 DEVICE",
+      "path": [
+        "/95465dc0-560c-4aa1-9d8c-548db9fb77fe/7e8a2c9c-a46f-4dc7-87c3-a215d1bf3811"
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "ref": "J10",
+      "value": "USB-C USB2 DEBUG",
+      "path": [
+        "/d950bef0-f4c5-4ebb-aabe-71281bdfb2ac/6bce7d44-c535-4e40-aa23-22365707bbbd"
+      ]
+    },
+    {
+      "ref": "J17",
+      "value": "USB-C Receptacle USB2",
+      "path": [
+        "/fb5495dc-7ba5-45fd-96e3-47ad6543d411/83685a06-21cd-4dff-964d-ad23bcf38c6a"
+      ]
+    },
+    {
+      "ref": "J4",
+      "value": "USB-C Receptacle USB2",
+      "path": [
+        "/aca29eb6-0c72-4046-8a0b-da3f388ccf14/62897a55-4368-4fe0-996b-e9df8c683d10"
+      ]
+    },
+    {
+      "ref": "J20",
+      "value": "USB-C USB2 DEVICE",
+      "path": [
+        "/95465dc0-560c-4aa1-9d8c-548db9fb77fe/7e8a2c9c-a46f-4dc7-87c3-a215d1bf3811"
+      ]
+    }
+  ]
+}

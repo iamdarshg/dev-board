@@ -1,0 +1,7 @@
+# Exact ordinary Dev Board evidence, Dec 26
+
+Canonical audited commit `59c56371507061639988822c0019e66c07e54461`; PCB SHA-256 `71512771FB16BF34ED5FC37423EBD1143A9A8AA864EA0A2E2D0D8D70408240AD`; project SHA `DF7B67DDC7E7F44AD1A76153DF22101BD01841ECFEB3633A6D27A276A4CCA1F4`. Fresh generic layout-only KiCad 9.0.7 report exact SHA `48F3836B96E0AFFF0226D35893ED6E9AA2FBC819433FDD2AE39EA0376BF3AE37`: 0 reported opens, 0 errors, 20 warnings. This does not establish full connectivity or parity; no-net pads and schematic association are separate gates.
+
+Two independently scoped readers confirmed the ordinary MCU/USB symbol identity lineage. The original `dev-real.kicad_sch` and held checkpoint share the relevant hierarchy identifiers, but child source hashes and checkpoint board/project revisions differ. Historical production netlist association matched 15 of 15 limited ordinary USB sets; this is historical metadata corroboration, not exact full source parity, electrical logic, or simulation acceptance.
+
+Thermal input qualification: FAIL for missing verified material thermal conductivity, operating loads/workload, component thermal models, and mechanical/environmental boundary. No thermal simulation performed. Logic input qualification: FAIL for missing actual source-matched parasitic/coupling and driver/receiver models and concurrent noise fixture; no ideal substitute run. No new design closure or release credit. All other subsystems are excluded from this scoped evidence. The existing overall release FAIL remains, with no order authorization.

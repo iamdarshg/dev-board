@@ -1,0 +1,91 @@
+{
+  "canonical": {
+    "path": "boards\\devboard\\d181_fab.kicad_pcb",
+    "raw": "71512771fb16bf34ed5fc37423ebd1143a9a8aa864ea0a2e2d0d8d70408240ad",
+    "lf": "c807d21585f0be18130712f382f9689142f0d62969be8a0ca4c1de7b7994af76",
+    "size": 7371562
+  },
+  "checkpoint": {
+    "path": "boards\\devboard\\review-checkpoints\\2026-12-06-zero-opens\\d181_fab.kicad_pcb",
+    "raw": "9c77ccad39d1716d5d25009adfa735b0524e6b11fa7ad6b28bd8536c4d3ea49f",
+    "lf": "accd2e138aa593db97005d4d27cff5690feabe99d7642348f36ea915517102d0",
+    "size": 8194190
+  },
+  "schematics": [
+    {
+      "path": "boards\\devboard\\review-checkpoints\\2026-12-06-zero-opens\\d181_fab.kicad_sch",
+      "raw": "db93ab929b2f264a7a8373b020edb802c19d22c8e4052cb1d5691f40399498d0",
+      "lf": "abc239aa96a7874c5f5dff8839d0f4ccffbfd5abf0d3df5814d018a3fb31e49c",
+      "size": 227067,
+      "root_uuid": "53d6bfbe-b600-4a9a-86be-e807ba51b147",
+      "ordinary_sheet_files": [
+        "stm32h7s3z8_imperial_local_labels.kicad_sch",
+        "RP2350B_minimal_hier.kicad_sch"
+      ]
+    },
+    {
+      "path": "boards\\devboard\\review-checkpoints\\2026-12-06-zero-opens\\dev-real.kicad_sch",
+      "raw": "8c43ac7350628cfef231a88dfa6185e958971f4f0b1a0e938dee4b95905b9d80",
+      "lf": "40c9d5651c1f97efc63bb2d9ab38a3ea18d84d3499d49f5e2cd3c192ca99c2bd",
+      "size": 226588,
+      "root_uuid": "53d6bfbe-b600-4a9a-86be-e807ba51b147",
+      "ordinary_sheet_files": [
+        "stm32h7s3z8_imperial_local_labels.kicad_sch",
+        "RP2350B_minimal_hier.kicad_sch"
+      ]
+    },
+    {
+      "path": "dev-real.kicad_sch",
+      "raw": "8c43ac7350628cfef231a88dfa6185e958971f4f0b1a0e938dee4b95905b9d80",
+      "lf": "40c9d5651c1f97efc63bb2d9ab38a3ea18d84d3499d49f5e2cd3c192ca99c2bd",
+      "size": 226588,
+      "root_uuid": "53d6bfbe-b600-4a9a-86be-e807ba51b147",
+      "ordinary_sheet_files": [
+        "stm32h7s3z8_imperial_local_labels.kicad_sch",
+        "RP2350B_minimal_hier.kicad_sch"
+      ]
+    },
+    {
+      "path": "dev_board.kicad_sch",
+      "raw": "edbccc0dbe97d500616ee363ac05009c52566501fd2de49246336fbb47957791",
+      "lf": "3c822502d949e7a1fc9842c4e12657667302c91c2927866ac76db0dee6447715",
+      "size": 1001086,
+      "root_uuid": "94683f5c-9cd9-448e-be96-9792537b5cb8",
+      "ordinary_sheet_files": []
+    }
+  ],
+  "ordinary_mcu_only": {
+    "canonical": [
+      {
+        "reference": "U23",
+        "ordinary_mcu_identifier": "STM32H7S3Z8T6",
+        "path": [
+          "/95465dc0-560c-4aa1-9d8c-548db9fb77fe/79e152fb-07f8-43f2-9e4f-0e39b5e3a563"
+        ]
+      },
+      {
+        "reference": "U4",
+        "ordinary_mcu_identifier": "RP2350B",
+        "path": [
+          "/aca29eb6-0c72-4046-8a0b-da3f388ccf14/b846955e-58e9-40a3-8dfd-dcbcf9c75048"
+        ]
+      }
+    ],
+    "checkpoint": [
+      {
+        "reference": "U23",
+        "ordinary_mcu_identifier": "STM32H7S3Z8T6",
+        "path": [
+          "/95465dc0-560c-4aa1-9d8c-548db9fb77fe/79e152fb-07f8-43f2-9e4f-0e39b5e3a563"
+        ]
+      },
+      {
+        "reference": "U4",
+        "ordinary_mcu_identifier": "RP2350B",
+        "path": [
+          "/aca29eb6-0c72-4046-8a0b-da3f388ccf14/b846955e-58e9-40a3-8dfd-dcbcf9c75048"
+        ]
+      }
+    ]
+  }
+}
