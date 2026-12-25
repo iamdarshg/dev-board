@@ -1,0 +1,67 @@
+{
+  "board_sha256": "71512771fb16bf34ed5fc37423ebd1143a9a8aa864ea0a2e2d0d8d70408240ad",
+  "footprints": [
+    {
+      "ref": "J4",
+      "footprint": "USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+      "description": "USB 2.0 Type C Receptacle, GCT, 16P, top mounted, horizontal, 5A: https://gct.co/files/drawings/usb4105.pdf",
+      "keywords": "USB C Type-C Receptacle SMD USB 2.0 16P 16C USB4105-15-A USB4105-15-A-060 USB4105-15-A-120 USB4105-GF-A USB4105-GF-A-060 USB4105-GF-A-120",
+      "distinct_signal_contact_names": [
+        "A1",
+        "A12",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "B1",
+        "B12",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ],
+      "shell_stake_pad_count": 4,
+      "shell_stake_drills_mm": [
+        "0.6x1.7",
+        "0.6x1.4",
+        "0.6x1.7",
+        "0.6x1.4"
+      ]
+    },
+    {
+      "ref": "J20",
+      "footprint": "USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+      "description": "USB 2.0 Type C Receptacle, GCT, 16P, top mounted, horizontal, 5A: https://gct.co/files/drawings/usb4105.pdf",
+      "keywords": "USB C Type-C Receptacle SMD USB 2.0 16P 16C USB4105-15-A USB4105-15-A-060 USB4105-15-A-120 USB4105-GF-A USB4105-GF-A-060 USB4105-GF-A-120",
+      "distinct_signal_contact_names": [
+        "A1",
+        "A12",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "B1",
+        "B12",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ],
+      "shell_stake_pad_count": 4,
+      "shell_stake_drills_mm": [
+        "0.6x1.7",
+        "0.6x1.4",
+        "0.6x1.7",
+        "0.6x1.4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "boardSHA": "71512771FB16BF34ED5FC37423EBD1143A9A8AA864EA0A2E2D0D8D70408240AD",
+  "revision": "3c630e4c7909e863a7a4a1f39be375edddb4920f",
+  "scope": "Generic ordinary USB connector and MCU package vendor data only; no electrical integration, no simulation",
+  "ST": {
+    "url": "https://www.st.com/resource/en/datasheet/stm32h7s3z8.pdf",
+    "sha": "AEB8021F536808CBA670DBAE1D475B25B2E779FE9C58772B65B7099D690FCD0C",
+    "document": "DS14359 Rev 8 Table 161 printed pages 324-325",
+    "package": "LQFP144 20x20",
+    "thermalMetricCPerW": {
+      "junctionAmbient": 36.4,
+      "junctionBoard": 25.3,
+      "junctionCase": 7.9
+    },
+    "operatingAmbientC": [
+      -40,
+      85
+    ],
+    "category": "vendor package/reference metric, not board-specific model or heat load"
+  },
+  "RP": {
+    "url": "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf",
+    "sha": "B048EDD5BED92643912697E04C70F3E482C9B7DB88375863D21FAF1CAE09C537",
+    "release": "9 build 2026-11-19 f6dffdf503a8",
+    "section": "14.2.1 Table 1671 PDF pages 1327-1328",
+    "package": "RP2350B QFN80",
+    "junctionAmbientStillAir": "TBD",
+    "junctionAmbient1mps": "TBD",
+    "junctionAmbient2mps": "TBD",
+    "junctionBoard": "TBD",
+    "junctionCase": "TBD",
+    "category": "vendor metrics unavailable"
+  },
+  "USB": {
+    "url": "https://gct.co/files/specs/usb4105-spec.pdf",
+    "document": "A3 2023-02-27 pages 2-3",
+    "source": "first-party public web text; local curl 403",
+    "ratingOnly": "5 A collective VBUS; 6.25 A collective GND; operating -40 to +85 C; temperature rise limit 30 C under manufacturer specified test",
+    "actualLoad": "unverified"
+  },
+  "material": {
+    "NP140F": {
+      "url": "https://rs.jlcpcb.com/static/file/nan-ya-np-140f-datasheet.pdf",
+      "sha": "C322C71E324CDC98D88806AFE35C3E837FD0502FFB2070D52DE80F01617608F8",
+      "source": "Nan Ya-authored 2016 datasheet hosted by JLCPCB, not actual PCBWay order certification",
+      "conductivity": "not found in 2-page sheet"
+    },
+    "FR4Generic": "generic name, no exact grade",
+    "SM001": "generic fabrication mask name, no exact manufacturer grade"
+  },
+  "solver": {
+    "CalculiX": "ccx.exe version 2.22 verified",
+    "Gmsh": "4.15.2 verified",
+    "OpenFOAM": "local wrapper exists, actual runtime not launched",
+    "WSL": "Ubuntu2404 installed; not used",
+    "simulationRan": false
+  },
+  "gate": "FAIL: actual bench workload/heat load, verified material conductivity and thermal model/boundary conditions still absent",
+  "noCanonicalChanges": true
+}
