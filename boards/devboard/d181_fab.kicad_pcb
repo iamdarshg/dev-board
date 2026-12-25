@@ -6305,7 +6305,7 @@
 			)
 		)
 	)
-	(footprint "L_Kyocera_LMLP07C7D_7.3x6.6mm"
+	(footprint "Inductor_SMD:L_Kyocera_LMLP07C7D_7.3x6.6mm"
 		(layer "F.Cu")
 		(uuid "151c9d5f-3e0c-4d96-bc3a-d4aeb6cb475b")
 		(at 72 65)
